@@ -11,7 +11,7 @@ import zipfile
 
 SOURCE_DIRS={'.github','apex_ai','assets','Support','Licences','docs','tools','tests'}
 SOURCE_FILES={'.gitignore','.gitattributes','.python-version','README.md','README_FIRST_APEX5.txt',
-              'Installer.bat','LICENSE','NOTICE','requirements.txt','CONTRIBUTING.md'}
+              'Installer.bat','LICENSE','NOTICE','requirements.txt','requirements-test.txt','CONTRIBUTING.md'}
 INSTALL_DIRS={'apex_ai','assets','Support','Licences','docs'}
 INSTALL_FILES={'Installer.bat','README_FIRST_APEX5.txt','README.md','LICENSE','NOTICE'}
 PRIVATE_NAMES={'data-location.txt','settings.json','current-runtime.json','active_values.json',

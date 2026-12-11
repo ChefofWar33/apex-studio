@@ -5,6 +5,7 @@ not depend on personal laps, profiles, absolute developer paths, Forza, or a
 virtual controller driver. They do not send driving commands.
 
 ```powershell
+python -m pip install --only-binary=:all: -r requirements-test.txt
 python -m unittest discover -s tests -v
 python tools\export_guide.py --check
 python tools\audit_release.py . --kind source

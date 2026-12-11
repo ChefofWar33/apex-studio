@@ -117,17 +117,21 @@ Install official CPython 3.12 for Windows with Tcl/Tk support, then run:
 
 ```powershell
 py -3.12 -m venv .venv
-.venv\Scripts\python.exe -m pip install --only-binary=:all: -r requirements.txt
+.venv\Scripts\python.exe -m pip install --only-binary=numpy,scipy -r requirements.txt
 .venv\Scripts\python.exe -m apex_ai.studio_native
 ```
 
 The source tree uses its own ignored `data` folder unless you explicitly provide
 `data-location.txt`. Never commit that pointer or the data it selects.
 Automatic driving still requires the virtual-controller driver.
+Unlike NumPy and SciPy, vgamepad is distributed as a source package. Its pip
+installation can open its bundled ViGEmBus driver installer on Windows. Use the
+packaged Windows release if you prefer Apex's separate optional driver step.
 
 ## Test and build
 
 ```powershell
+.venv\Scripts\python.exe -m pip install --only-binary=:all: -r requirements-test.txt
 .venv\Scripts\python.exe -m unittest discover -s tests -v
 .venv\Scripts\python.exe tools\export_guide.py --check
 .venv\Scripts\python.exe tools\audit_release.py . --kind source
