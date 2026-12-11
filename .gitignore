@@ -1,0 +1,41 @@
+# Local runtime and generated output
+.venv/
+.runtime/
+__pycache__/
+*.py[cod]
+/build/
+/dist/
+/release/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Private application state and development evidence
+data-location.txt
+/data/
+/reports/
+/logs/
+/.traction-work/
+*.log
+*.jsonl
+*.partial
+*.csv
+*.npz
+*.pt
+*.lnk
+*.zip
+*.exe
+*.dll
+*.pyd
+
+# Credentials and machine settings
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

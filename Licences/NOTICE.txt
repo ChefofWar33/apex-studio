@@ -1,0 +1,5 @@
+APEX AI is a new application interface and integration layer.
+The initial vehicle-control implementation contains code from the user-supplied
+Ziggy Racer repository (Talon Townsend), licensed PolyForm Noncommercial 1.0.0.
+Copyright and licence notices are retained. This does not grant commercial rights.
+The controller implementation needs separate authorisation before commercial release.
