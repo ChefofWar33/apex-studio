@@ -1,6 +1,8 @@
 # Apex Studio
 
-**Record a reference lap. Let Apex drive it. Compare every corner.**
+**Self-driving controller, telemetry and lap analysis for Forza Horizon 6.**
+
+Record a reference lap. Let Apex drive it. Compare every corner.
 
 <!-- installer-download:start -->
 [![Download Installer — Windows x64](https://img.shields.io/badge/Download_Installer-Windows_x64-2ea44f?style=for-the-badge)](<https://github.com/brycepeters1999/apex-studio/releases/download/v5.0.7-alpha.1/Apex-Studio-5.0.7-alpha.1-Windows-x64-Installer.zip>)
@@ -12,8 +14,8 @@ Windows x64 · Forza Horizon 6 · Free to download · Noncommercial source-avail
 
 [![Windows checks](https://github.com/brycepeters1999/apex-studio/actions/workflows/tests.yml/badge.svg)](https://github.com/brycepeters1999/apex-studio/actions/workflows/tests.yml)
 
-Apex Studio is a desktop app for automated driving and lap analysis in Forza
-Horizon 6. Start with a recorded reference lap, watch Apex drive its racing line,
+Apex Studio is a Windows desktop app for self-driving, live telemetry and lap
+analysis in Forza Horizon 6. Start with a recorded reference lap, watch Apex drive its racing line,
 then inspect the speeds, inputs and sector times that explain the result.
 
 Use it to explore a car's behaviour, compare laps and investigate where time is
