@@ -55,4 +55,19 @@ as part of automated validation. New-user driving tests remain manual.
 Run tests and privacy checks. Verify checksums and compare installer code hashes
 with the source tree. Read the license and notices. Create a GitHub repository
 and publish artifacts only when the owner explicitly authorizes publication.
-The prepared local repository has no remote and no automatic publishing workflow.
+Publishing installers remains a manual owner action. The download-link workflow
+only updates the README after a release changes; it does not publish software.
+
+## Automatic installer button
+
+Attach the Windows installer to a draft release before publishing it. Keep the
+name pattern `Apex-Studio-VERSION-Windows-x64-Installer.zip`. The workflow selects
+the most recently published release with a fully uploaded matching installer,
+including alpha pre-releases. It updates the button and notes/checksums link
+together. Drafts, incomplete uploads, and releases without installers are skipped.
+
+Release publication, editing, deletion, and withdrawal trigger a refresh. If you
+upload assets after publishing, run **Update installer download button** from
+GitHub Actions using **Run workflow**. Publishing from a draft with its assets
+already attached requires no manual README edit. The workflow needs only the
+temporary repository token and writes only the marked README block.

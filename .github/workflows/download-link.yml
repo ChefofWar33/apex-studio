@@ -1,0 +1,32 @@
+name: Update installer download button
+on:
+  release:
+    types: [published, edited, deleted, unpublished, released, prereleased]
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/download-link.yml
+      - tools/update_download_link.py
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: readme-installer-download
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: python tools/update_download_link.py --write
+        env:
+          GH_TOKEN: ${{ github.token }}

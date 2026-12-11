@@ -1,8 +1,10 @@
 # Apex Studio
 
-[![Download Installer — Windows x64](https://img.shields.io/badge/Download_Installer-Windows_x64-2ea44f?style=for-the-badge)](https://github.com/brycepeters1999/apex-studio/releases/download/v5.0.7-alpha.1/Apex-Studio-5.0.7-alpha.1-Windows-x64-Installer.zip)
+<!-- installer-download:start -->
+[![Download Installer — Windows x64](https://img.shields.io/badge/Download_Installer-Windows_x64-2ea44f?style=for-the-badge)](<https://github.com/brycepeters1999/apex-studio/releases/download/v5.0.7-alpha.1/Apex-Studio-5.0.7-alpha.1-Windows-x64-Installer.zip>)
 
-[Alpha release notes and checksums](https://github.com/brycepeters1999/apex-studio/releases/tag/v5.0.7-alpha.1)
+[Release notes and checksums](<https://github.com/brycepeters1999/apex-studio/releases/tag/v5.0.7-alpha.1>)
+<!-- installer-download:end -->
 
 **5.0.7-alpha.1 · Windows x64 · Forza Horizon 6 · Noncommercial source-available alpha**
 
